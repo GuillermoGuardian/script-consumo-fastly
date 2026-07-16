@@ -1,0 +1,8 @@
+# Reportes generados (contienen IDs y nombres de servicios de la cuenta)
+*.csv
+
+# Configuración local de herramientas
+.claude/
+
+# Archivos del sistema
+.DS_Store
